@@ -80,6 +80,7 @@ const App = () => {
     <div className="min-h-screen bg-[#0f172a] text-slate-200 selection:bg-cyan-500/30">
       
       <section className="pt-32 pb-20 px-6 text-center">
+        
         <div className="max-w-4xl mx-auto">
           <div className="mb-8 inline-block shadow-[0_0_30px_rgba(6,182,212,0.3)] rounded-full">
             <div className="w-32 h-32 md:w-60 md:h-60 rounded-full border-4 border-cyan-500/30 p-1 bg-slate-800">
